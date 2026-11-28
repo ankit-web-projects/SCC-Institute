@@ -1,91 +1,261 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Ankit - web developer</title>
-
+    <title>SCC Institute | Quality Education</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- NEW FACILITIES DESIGN CSS -->
+    <style>
+        #facilities {
+            position: relative;
+            overflow: hidden;
+            padding: 85px 7%;
+            background: #eef7ff;
+            text-align: center;
+        }
+
+        #facilities .facilities-heading span {
+            display: inline-block;
+            color: #1877c9;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            margin-bottom: 12px;
+        }
+
+        #facilities .facilities-heading h2 {
+            color: #092e50;
+            font-size: 38px;
+            margin: 0 0 12px;
+        }
+
+        #facilities .facilities-heading p {
+            color: #61778c;
+            font-size: 16px;
+            margin-bottom: 45px;
+        }
+
+        #facilities .facility-container {
+            max-width: 1150px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+            text-align: left;
+        }
+
+        #facilities .facility-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 25px;
+            display: grid;
+            grid-template-columns: 1fr 0.9fr;
+            align-items: center;
+            gap: 18px;
+            min-height: 255px;
+            box-shadow: 0 8px 28px rgba(20, 75, 120, 0.09);
+            border: 1px solid #e2effa;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        #facilities .facility-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 32px rgba(20, 75, 120, 0.15);
+        }
+
+        #facilities .facility-icon {
+            width: 46px;
+            height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #e8f4ff;
+            border-radius: 12px;
+            font-size: 24px;
+            margin-bottom: 14px;
+        }
+
+        #facilities .facility-info h3 {
+            color: #103a60;
+            font-size: 20px;
+            margin: 0 0 10px;
+        }
+
+        #facilities .facility-info p {
+            color: #687d90;
+            font-size: 13px;
+            line-height: 1.7;
+            margin: 0 0 18px;
+        }
+
+        #facilities .facility-info a {
+            display: inline-block;
+            background: #0b3b65;
+            color: white;
+            padding: 10px 19px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            transition: background 0.3s ease;
+        }
+
+        #facilities .facility-info a:hover {
+            background: #1677c5;
+        }
+
+        #facilities .facility-images {
+            position: relative;
+            height: 190px;
+            min-width: 0;
+        }
+
+        #facilities .facility-main-photo {
+            width: 85%;
+            height: 155px;
+            position: absolute;
+            top: 0;
+            right: 0;
+            object-fit: cover;
+            border-radius: 13px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.13);
+        }
+
+        #facilities .facility-small-photo {
+            width: 58%;
+            height: 95px;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            object-fit: cover;
+            border: 5px solid white;
+            border-radius: 13px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.13);
+        }
+
+        @media (max-width: 900px) {
+            #facilities {
+                padding: 65px 5%;
+            }
+
+            #facilities .facility-container {
+                gap: 18px;
+            }
+
+            #facilities .facility-card {
+                padding: 18px;
+                gap: 12px;
+            }
+
+            #facilities .facility-info h3 {
+                font-size: 17px;
+            }
+        }
+
+        @media (max-width: 650px) {
+            #facilities .facility-container {
+                grid-template-columns: 1fr;
+            }
+
+            #facilities .facility-card {
+                grid-template-columns: 1fr 0.85fr;
+            }
+
+            #facilities .facilities-heading h2 {
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            #facilities .facility-card {
+                grid-template-columns: 1fr;
+            }
+
+            #facilities .facility-images {
+                height: 180px;
+                margin-top: 5px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- Header -->
+    <!-- HEADER -->
     <header>
-
         <img src="logo.png" alt="SCC Institute Logo" class="logo">
 
         <h1>SCC INSTITUTE</h1>
-
         <p>Quality Education for a Bright Future</p>
 
         <button class="menu-btn" id="menu-btn" type="button">☰</button>
+
         <nav id="main-nav">
             <a href="#home">Home</a>
             <a href="#about">About</a>
+            <a href="#teachers">Our Teachers</a>
+            <a href="#gallery">Gallery</a>
             <a href="#courses">Courses</a>
             <a href="#timetable">Time Table</a>
             <a href="#facilities">Facilities</a>
             <a href="#admission">Admission Enquiry</a>
             <a href="#contact">Contact</a>
         </nav>
-
     </header>
 
 
-    <!-- Home Section -->
-<section id="home" class="hero">
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
 
-    <div class="hero-content">
+        <div class="hero-content">
 
-        <h2>Welcome to SCC Institute</h2>
+            <h2>Welcome to SCC Institute</h2>
 
-        <p class="hero-subtitle">
-            Quality Education • Smart Learning • Bright Future
-        </p>
+            <p class="hero-subtitle">
+                Quality Education • Smart Learning • Bright Future
+            </p>
 
-        <p>
-            We provide quality education and proper guidance
-            for students from Class 8th to Class 12th.
-        </p>
+            <p>
+                We provide quality education and proper guidance
+                for students from Class 8th to Class 12th.
+            </p>
 
-        <div class="hero-buttons">
-            <a href="#courses" class="btn">Explore Courses</a>
-            <a href="#contact" class="btn btn-outline">Contact Us</a>
+            <div class="hero-buttons">
+                <a href="#courses" class="btn">Explore Courses</a>
+                <a href="#contact" class="btn btn-outline">Contact Us</a>
+            </div>
+
+            <!-- SMART DASHBOARD -->
+            <div class="smart-dashboard">
+
+                <div class="dashboard-card">
+                    <span>🕐</span>
+                    <h3 id="live-time">00:00:00</h3>
+                    <p>Live Time</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <span>📅</span>
+                    <h3 id="live-date">Loading...</h3>
+                    <p>Today's Date</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <span>🎓</span>
+                    <h3>8th - 12th</h3>
+                    <p>Classes Available</p>
+                </div>
+
+            </div>
         </div>
+    </section>
 
 
-        <!-- Smart Dashboard -->
-        <div class="smart-dashboard">
-
-            <div class="dashboard-card">
-                <span>🕐</span>
-                <h3 id="live-time">00:00:00</h3>
-                <p>Live Time</p>
-            </div>
-
-            <div class="dashboard-card">
-                <span>📅</span>
-                <h3 id="live-date">Loading...</h3>
-                <p>Today's Date</p>
-            </div>
-
-            <div class="dashboard-card">
-                <span>🎓</span>
-                <h3>8th - 12th</h3>
-                <p>Classes Available</p>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-    <!-- About Section -->
+    <!-- ABOUT SECTION -->
     <section id="about">
 
         <h2>About SCC Institute</h2>
@@ -114,21 +284,158 @@
             </div>
 
             <div class="director-card">
-
                 <h3>Director</h3>
-
                 <h4>Sandeep Saigal</h4>
-
                 <p>SCC Institute</p>
+            </div>
 
+        </div>
+    </section>
+
+
+    <!-- OUR TEACHERS SECTION -->
+    
+<section id="teachers" class="school-message-section">
+
+    <div class="school-message-heading">
+        <span>MESSAGE</span>
+        <h2>From the Coaching Desk</h2>
+    </div>
+
+    <div class="school-message-slider">
+
+        <button class="message-arrow" id="message-prev" type="button">←</button>
+
+        <div class="message-slides">
+
+            <div class="message-slide active">
+                <div class="message-photo">
+                    <div class="photo-outline"></div>
+                    <img src="sandeep-sir.png" alt="Sandeep Sir">
+                    <span class="message-role">DIRECTOR</span>
+                </div>
+
+                <div class="message-content">
+                    <div class="message-name">Sandeep Sir</div>
+                    <h3>Director &amp; Mentor</h3>
+                    <p>
+                        Welcome to SCC Institute. Our aim is to provide
+                        quality education and proper guidance to every
+                        student. We believe that every student has the
+                        ability to learn, grow and achieve success.
+                    </p>
+                    <a href="#contact">Read More</a>
+                </div>
+            </div>
+
+            <div class="message-slide">
+                <div class="message-photo">
+                    <div class="photo-outline"></div>
+                    <img src="rajat-sir.png" alt="Rajat Sir">
+                    <span class="message-role">TEACHER</span>
+                </div>
+
+                <div class="message-content">
+                    <div class="message-name">Rajat Sir</div>
+                    <h3>Teacher &amp; Mentor</h3>
+                    <p>
+                        At SCC Institute, we focus on clear concepts,
+                        regular practice and individual guidance.
+                        Our goal is to make learning simple and help
+                        students build confidence in their studies.
+                    </p>
+                    <a href="#contact">Read More</a>
+                </div>
             </div>
 
         </div>
 
+        <button class="message-arrow" id="message-next" type="button">→</button>
+
+    </div>
+
+    <div class="message-dots">
+        <button class="message-dot active" type="button" aria-label="Sandeep Sir"></button>
+        <button class="message-dot" type="button" aria-label="Rajat Sir"></button>
+    </div>
+
+</section>
+
+
+
+    <!-- SCC INSTITUTE PHOTO GALLERY -->
+    <section id="gallery" class="institute-gallery">
+
+        <div class="gallery-heading">
+
+            <span>OUR MEMORIES</span>
+
+            <h2>Life at SCC Institute</h2>
+
+            <p>
+                A glimpse of our institute, students and learning environment.
+            </p>
+
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card">
+
+                <img src="student-photo.png"
+                     alt="Student studying at SCC Institute">
+
+                <div class="gallery-caption">
+                    <h3>Focused Learning</h3>
+                    <p>Learning with dedication</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card gallery-feature">
+
+                <img src="institute-banner.png"
+                     alt="SCC Institute banner and teachers">
+
+                <div class="gallery-caption">
+                    <h3>Our Institute</h3>
+                    <p>Welcome to SCC Institute</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img src="students-group.png"
+                     alt="SCC Institute students group photograph">
+
+                <div class="gallery-caption">
+                    <h3>Our Students</h3>
+                    <p>Growing and learning together</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-card">
+
+                <img src="classroom-photo.png"
+                     alt="SCC Institute classroom">
+
+                <div class="gallery-caption">
+                    <h3>Our Classroom</h3>
+                    <p>A positive learning environment</p>
+                </div>
+
+            </div>
+
+        </div>
     </section>
 
 
-    <!-- Courses Section -->
+    <!-- COURSES SECTION -->
     <section id="courses">
 
         <h2>Our Courses</h2>
@@ -154,11 +461,10 @@
             </div>
 
         </div>
-
     </section>
 
 
-    <!-- Notice Board Section -->
+    <!-- NOTICE BOARD SECTION -->
     <section id="notices" class="notice-section">
 
         <div class="section-title">
@@ -174,51 +480,36 @@
         <div class="notice-container">
 
             <div class="notice-card">
-
                 <span class="notice-date">NEW</span>
-
                 <h3>🎓 Admissions Open</h3>
-
                 <p>
                     Admissions are now open for new batches at SCC Institute.
                 </p>
-
             </div>
 
-
             <div class="notice-card">
-
                 <span class="notice-date">UPDATE</span>
-
                 <h3>📚 New Batch Starting Soon</h3>
-
                 <p>
                     New coaching batches will be starting soon.
                     Contact us for details.
                 </p>
-
             </div>
 
-
             <div class="notice-card">
-
                 <span class="notice-date">INFO</span>
-
                 <h3>📝 Regular Classes</h3>
-
                 <p>
                     Students are requested to attend classes regularly
                     and on time.
                 </p>
-
             </div>
 
         </div>
-
     </section>
 
 
-    <!-- Achievements Section -->
+    <!-- ACHIEVEMENTS SECTION -->
     <section id="achievements" class="achievements-section">
 
         <div class="section-title">
@@ -234,105 +525,86 @@
         <div class="achievement-container">
 
             <div class="achievement-card">
-
                 <div class="achievement-icon">🎓</div>
-
                 <h3>Successful Students</h3>
-
                 <p>
                     Helping students move forward with quality education.
                 </p>
-
             </div>
 
-
             <div class="achievement-card">
-
                 <div class="achievement-icon">🏅</div>
-
                 <h3>Excellent Results</h3>
-
                 <p>
                     Focused learning and regular practice for better results.
                 </p>
-
             </div>
 
-
             <div class="achievement-card">
-
                 <div class="achievement-icon">📚</div>
-
                 <h3>Quality Education</h3>
-
                 <p>
                     Concept-based learning in a friendly environment.
                 </p>
-
             </div>
 
-
             <div class="achievement-card">
-
                 <div class="achievement-icon">⭐</div>
-
                 <h3>Student Growth</h3>
-
                 <p>
                     Supporting students throughout their learning journey.
                 </p>
-
             </div>
 
         </div>
-
     </section>
-    <!-- Student Testimonials Section -->
-<section id="testimonials" class="testimonials">
 
-    <div class="section-title">
-        <h2>What Our Students Say</h2>
-        <p>Feedback from our students</p>
-    </div>
 
-    <div class="testimonial-container">
+    <!-- STUDENT TESTIMONIALS -->
+    <section id="testimonials" class="testimonials">
 
-        <div class="testimonial-card">
-            <div class="quote-icon">❝</div>
-            <p>
-                The teachers explain every topic clearly.
-                I enjoy learning at SCC Institute.
-            </p>
-            <h3>Student Name</h3>
-            <span>Class 10th Student</span>
+        <div class="section-title">
+            <h2>What Our Students Say</h2>
+            <p>Feedback from our students</p>
         </div>
 
-        <div class="testimonial-card">
-            <div class="quote-icon">❝</div>
-            <p>
-                The smart classes and proper notes
-                make learning easier for me.
-            </p>
-            <h3>Student Name</h3>
-            <span>Class 12th Student</span>
+        <div class="testimonial-container">
+
+            <div class="testimonial-card">
+                <div class="quote-icon">❝</div>
+                <p>
+                    The teachers explain every topic clearly.
+                    I enjoy learning at SCC Institute.
+                </p>
+                <h3>Student Name</h3>
+                <span>Class 10th Student</span>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="quote-icon">❝</div>
+                <p>
+                    The smart classes and proper notes
+                    make learning easier for me.
+                </p>
+                <h3>Student Name</h3>
+                <span>Class 12th Student</span>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="quote-icon">❝</div>
+                <p>
+                    Teachers are supportive and always
+                    help us understand difficult topics.
+                </p>
+                <h3>Student Name</h3>
+                <span>Class 9th Student</span>
+            </div>
+
         </div>
-
-        <div class="testimonial-card">
-            <div class="quote-icon">❝</div>
-            <p>
-                Teachers are supportive and always
-                help us understand difficult topics.
-            </p>
-            <h3>Student Name</h3>
-            <span>Class 9th Student</span>
-        </div>
-
-    </div>
-
-</section>
+    </section>
 
 
-    <!-- Institute Statistics Section -->
+    <!-- INSTITUTE STATISTICS -->
     <section id="statistics" class="statistics-section">
 
         <div class="section-title">
@@ -347,79 +619,47 @@
 
         <div class="stats-container">
 
-            <!-- Students -->
             <div class="stat-card">
-
                 <div class="stat-photo">
-                    <img src="students.png"
-                         alt="SCC Institute Students">
+                    <img src="students.png" alt="SCC Institute Students">
                 </div>
-
                 <div class="stat-icon">👨‍🎓</div>
-
                 <h3>500+</h3>
-
                 <p>Students</p>
-
             </div>
 
-
-            <!-- Teachers -->
             <div class="stat-card">
-
                 <div class="stat-photo">
-                    <img src="teacher.png"
-                         alt="SCC Institute Teacher">
+                    <img src="teacher.png" alt="SCC Institute Teacher">
                 </div>
-
                 <div class="stat-icon">👨‍🏫</div>
-
                 <h3>20+</h3>
-
                 <p>Teachers</p>
-
             </div>
 
-
-            <!-- Courses -->
             <div class="stat-card">
-
                 <div class="stat-photo">
-                    <img src="courses.png"
-                         alt="SCC Institute Courses">
+                    <img src="courses.png" alt="SCC Institute Courses">
                 </div>
-
                 <div class="stat-icon">📚</div>
-
                 <h3>10+</h3>
-
                 <p>Courses</p>
-
             </div>
 
-
-            <!-- Years -->
             <div class="stat-card">
-
                 <div class="stat-photo">
-                    <img src="years.png"
-                         alt="SCC Institute Years of Excellence">
+                    <img src="years.png" alt="SCC Institute Years of Excellence">
                 </div>
-
                 <div class="stat-icon">🏆</div>
-
                 <h3>5+</h3>
-
                 <p>Years of Excellence</p>
-
             </div>
 
         </div>
-
     </section>
 
 
-    <!-- Time Table Section -->
+    <!-- TIME TABLE SECTION -->
     <section id="timetable">
 
         <h2>Class Timings</h2>
@@ -447,65 +687,184 @@
             </div>
 
         </div>
-
     </section>
 
 
-    <!-- Facilities Section -->
+    <!-- UPDATED FACILITIES SECTION -->
     <section id="facilities">
 
-        <h2>Our Facilities</h2>
+        <div class="facilities-heading">
 
-        <div class="facility-container">
+            <span>OUR FACILITIES</span>
 
-            <div class="facility-card">
-                <h3>📚 Library</h3>
-                <p>
-                    Students can use our library for study and learning.
-                </p>
-            </div>
+            <h2>Our Facilities</h2>
 
-            <div class="facility-card">
-                <h3>🖥️ Smart Board Teaching</h3>
-                <p>
-                    Smart board technology makes learning more interactive.
-                </p>
-            </div>
-
-            <div class="facility-card">
-                <h3>📝 Proper Notes</h3>
-                <p>
-                    Students receive proper notes for better preparation.
-                </p>
-            </div>
-
-            <div class="facility-card">
-                <h3>📹 Classroom Cameras</h3>
-                <p>
-                    Cameras are installed in all classrooms.
-                </p>
-            </div>
-
-            <div class="facility-card">
-                <h3>💻 Computer Classes</h3>
-                <p>
-                    Computer education is available for students.
-                </p>
-            </div>
-
-            <div class="facility-card">
-                <h3>❄️ Fully AC Classrooms</h3>
-                <p>
-                    Comfortable and fully air-conditioned classrooms.
-                </p>
-            </div>
+            <p>Modern Infrastructure for Better Learning</p>
 
         </div>
 
+        <div class="facility-container">
+
+            <!-- LIBRARY -->
+            <div class="facility-card">
+
+                <div class="facility-info">
+                    <div class="facility-icon">📚</div>
+                    <h3>Library</h3>
+                    <p>
+                        A peaceful study space with useful books
+                        and learning resources for students.
+                    </p>
+                    <a href="#contact">Know More</a>
+                </div>
+
+                <div class="facility-images">
+                    <img src="library.png"
+                         alt="SCC Institute Library"
+                         class="facility-main-photo">
+
+                    <img src="library.png"
+                         alt="Library books and study area"
+                         class="facility-small-photo">
+                </div>
+
+            </div>
+
+
+            <!-- SMART BOARD -->
+            <div class="facility-card">
+
+                <div class="facility-info">
+                    <div class="facility-icon">🖥️</div>
+                    <h3>Smart Board Teaching</h3>
+                    <p>
+                        Interactive smart board teaching makes
+                        lessons easier to understand.
+                    </p>
+                    <a href="#contact">Know More</a>
+                </div>
+
+                <div class="facility-images">
+                    <img src="smartboard.png"
+                         alt="SCC Institute Smart Board"
+                         class="facility-main-photo">
+
+                    <img src="smartboard.png"
+                         alt="Smart board classroom"
+                         class="facility-small-photo">
+                </div>
+
+            </div>
+
+
+            <!-- PROPER NOTES -->
+            <div class="facility-card">
+
+                <div class="facility-info">
+                    <div class="facility-icon">📝</div>
+                    <h3>Proper Notes</h3>
+                    <p>
+                        Well-organised notes help students
+                        revise topics and prepare for exams.
+                    </p>
+                    <a href="#contact">Know More</a>
+                </div>
+
+                <div class="facility-images">
+                    <img src="notes.png"
+                         alt="SCC Institute Study Notes"
+                         class="facility-main-photo">
+
+                    <img src="notes.png"
+                         alt="Study notes and learning material"
+                         class="facility-small-photo">
+                </div>
+
+            </div>
+
+
+            <!-- CLASSROOM CAMERAS -->
+            <div class="facility-card">
+
+                <div class="facility-info">
+                    <div class="facility-icon">📹</div>
+                    <h3>Classroom Cameras</h3>
+                    <p>
+                        Cameras are installed in classrooms
+                        to support a monitored environment.
+                    </p>
+                    <a href="#contact">Know More</a>
+                </div>
+
+                <div class="facility-images">
+                    <img src="cameras.png"
+                         alt="SCC Institute Classroom Cameras"
+                         class="facility-main-photo">
+
+                    <img src="cameras.png"
+                         alt="Classroom camera facility"
+                         class="facility-small-photo">
+                </div>
+
+            </div>
+
+
+            <!-- COMPUTER CLASSES -->
+            <div class="facility-card">
+
+                <div class="facility-info">
+                    <div class="facility-icon">💻</div>
+                    <h3>Computer Classes</h3>
+                    <p>
+                        Students get opportunities to learn
+                        computer skills and practical knowledge.
+                    </p>
+                    <a href="#contact">Know More</a>
+                </div>
+
+                <div class="facility-images">
+                    <img src="computer-classes.png"
+                         alt="SCC Institute Computer Classes"
+                         class="facility-main-photo">
+
+                    <img src="computer-classes.png"
+                         alt="Computer learning facility"
+                         class="facility-small-photo">
+                </div>
+
+            </div>
+
+
+            <!-- FULLY AC CLASSROOMS -->
+            <div class="facility-card">
+
+                <div class="facility-info">
+                    <div class="facility-icon">❄️</div>
+                    <h3>Fully AC Classrooms</h3>
+                    <p>
+                        Air-conditioned classrooms provide
+                        a comfortable learning environment.
+                    </p>
+                    <a href="#contact">Know More</a>
+                </div>
+
+                <div class="facility-images">
+                    <img src="ac-classroom.png"
+                         alt="SCC Institute AC Classroom"
+                         class="facility-main-photo">
+
+                    <img src="ac-classroom.png"
+                         alt="Air-conditioned classroom"
+                         class="facility-small-photo">
+                </div>
+
+            </div>
+
+        </div>
     </section>
 
 
-    <!-- Admission Enquiry Section -->
+    <!-- ADMISSION ENQUIRY SECTION -->
     <section id="admission" class="admission-section">
 
         <div class="section-title">
@@ -522,64 +881,44 @@
 
             <form class="admission-form" id="admission-form">
 
-                <input
-                    type="text"
-                    id="studentName"
-                    placeholder="Student Name"
-                    required
-                >
+                <input type="text"
+                       id="studentName"
+                       placeholder="Student Name"
+                       required>
 
-                <input
-                    type="text"
-                    id="parentName"
-                    placeholder="Parent / Guardian Name"
-                    required
-                >
+                <input type="text"
+                       id="parentName"
+                       placeholder="Parent / Guardian Name"
+                       required>
 
-                <input
-                    type="tel"
-                    id="studentPhone"
-                    placeholder="Phone Number"
-                    required
-                >
+                <input type="tel"
+                       id="studentPhone"
+                       placeholder="Phone Number"
+                       required>
 
                 <select id="studentClass" required>
-
                     <option value="">Select Class</option>
-
                     <option>Class 8th</option>
-
                     <option>Class 9th</option>
-
                     <option>Class 10th</option>
-
                     <option>Class 11th</option>
-
                     <option>Class 12th</option>
-
                 </select>
 
-                <textarea
-                    id="enquiryMessage"
-                    placeholder="Write your enquiry..."
-                    rows="4"
-                ></textarea>
+                <textarea id="enquiryMessage"
+                          placeholder="Write your enquiry..."
+                          rows="4"></textarea>
 
-                <button
-                    type="submit"
-                    class="admission-btn"
-                >
+                <button type="submit" class="admission-btn">
                     📲 Send Enquiry on WhatsApp
                 </button>
 
             </form>
-
         </div>
-
     </section>
 
 
-    <!-- Contact Section -->
+    <!-- CONTACT SECTION -->
     <section id="contact">
 
         <h2>Contact Us</h2>
@@ -605,33 +944,25 @@
 
             </div>
 
-
             <div class="contact-buttons">
 
-                <a
-                    href="tel:9771891280"
-                    class="contact-btn"
-                >
+                <a href="tel:9771891280" class="contact-btn">
                     📞 Call Now
                 </a>
 
-                <a
-                    href="https://wa.me/919771891280"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="contact-btn whatsapp-btn"
-                >
+                <a href="https://wa.me/919771891280"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="contact-btn whatsapp-btn">
                     💬 WhatsApp
                 </a>
 
             </div>
-
         </div>
-
     </section>
 
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer>
 
         <h3>SCC INSTITUTE</h3>
@@ -649,8 +980,9 @@
         </p>
 
     </footer>
+
+
     <script src="script.js"></script>
 
 </body>
-
 </html>
