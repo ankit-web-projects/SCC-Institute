@@ -81,3 +81,56 @@ function updateDateTime() {
 updateDateTime();
 
 setInterval(updateDateTime, 1000);
+
+/* SCHOOL DESK AUTO SLIDER */
+
+(function () {
+    const slides = document.querySelectorAll(".message-slide");
+    const dots = document.querySelectorAll(".message-dot");
+    const next = document.getElementById("message-next");
+    const prev = document.getElementById("message-prev");
+
+    if (!slides.length || !next || !prev) return;
+
+    let current = 0;
+    let timer;
+
+    function showSlide(index) {
+        current = (index + slides.length) % slides.length;
+
+        slides.forEach((slide, i) => {
+            slide.classList.toggle("active", i === current);
+        });
+
+        dots.forEach((dot, i) => {
+            dot.classList.toggle("active", i === current);
+        });
+    }
+
+    function startSlider() {
+        clearInterval(timer);
+        timer = setInterval(() => {
+            showSlide(current + 1);
+        }, 5000);
+    }
+
+    next.addEventListener("click", () => {
+        showSlide(current + 1);
+        startSlider();
+    });
+
+    prev.addEventListener("click", () => {
+        showSlide(current - 1);
+        startSlider();
+    });
+
+    dots.forEach((dot, i) => {
+        dot.addEventListener("click", () => {
+            showSlide(i);
+            startSlider();
+        });
+    });
+
+    showSlide(0);
+    startSlider();
+})();
